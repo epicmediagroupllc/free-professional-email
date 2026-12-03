@@ -9,5 +9,16 @@
   },
   "homepage": "https://epicmediagroup.live",
   "license": "MIT",
-  "keywords": ["email", "custom domain", "gmail", "cloudflare", "small business", "dns"]
+  "keywords": [
+    "email",
+    "custom domain",
+    "gmail",
+    "cloudflare",
+    "small business",
+    "dns"
+  ],
+  "repository": "https://github.com/epicmediagroupllc/free-professional-email",
+  "privacyPolicyUrl": "https://epicmediagroup.live/plugins-privacy.html",
+  "supportUrl": "https://github.com/epicmediagroupllc/free-professional-email/issues",
+  "documentationUrl": "https://github.com/epicmediagroupllc/free-professional-email#readme"
 }
