@@ -1,0 +1,13 @@
+{
+  "name": "free-professional-email",
+  "version": "0.1.0",
+  "description": "Sets up a professional address on your own domain (you@yourbusiness.com) in a free Gmail inbox: receive through Cloudflare Email Routing, send through Gmail SMTP or Brevo's free relay, plus a branded signature.",
+  "author": {
+    "name": "Epic Media Group, LLC (Wes Guerrier)",
+    "email": "wes@epicmediagroup.live",
+    "url": "https://epicmediagroup.live"
+  },
+  "homepage": "https://epicmediagroup.live",
+  "license": "MIT",
+  "keywords": ["email", "custom domain", "gmail", "cloudflare", "small business", "dns"]
+}

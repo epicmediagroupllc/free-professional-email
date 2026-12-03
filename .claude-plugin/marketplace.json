@@ -1,0 +1,15 @@
+{
+  "name": "free-professional-email",
+  "owner": {
+    "name": "Epic Media Group, LLC",
+    "email": "wes@epicmediagroup.live"
+  },
+  "plugins": [
+    {
+      "name": "free-professional-email",
+      "source": "./",
+      "description": "Sets up a professional address on your own domain (you@yourbusiness.com) in a free Gmail inbox: receive through Cloudflare Email Routing, send through Gmail SMTP or Brevo's free relay, plus a branded signature."
+    }
+  ],
+  "description": "Sets up a professional address on your own domain (you@yourbusiness.com) in a free Gmail inbox: receive through Cloudflare Email Routing, send through Gmail SMTP or Brevo's free relay, plus a branded signature."
+}
